@@ -20,6 +20,7 @@ Open a photo or a video and that's all you see: your file, two arrows, and a few
 - **Real full screen.** The picture covers the whole display. Press `Z` to see it uncropped.
 - **Distraction-free video.** Controls hide on their own, with 10-second skip buttons when you need them.
 - **Simple editing.** Rotate, crop, adjust brightness, contrast, saturation and warmth, and trim videos.
+- **Updates itself** and speaks English, Spanish, Portuguese, Russian and Chinese.
 - **Your originals are safe.** **Save** creates a new file in `Pictures\Lumen` or `Videos\Lumen`.
 
 ## Screenshots
@@ -48,7 +49,7 @@ To uninstall, go to **Settings → Apps → Installed apps → Lumen**. Your sav
 
 | Type | Formats |
 |---|---|
-| Photos | JPG, PNG, BMP, GIF (first frame only), TIFF, WebP, HEIC/HEIF, ICO |
+| Photos | JPG, PNG, BMP, GIF, TIFF, WebP, HEIC/HEIF, ICO, AVIF, JXL, TGA, PSD, DDS, EXR, HDR, PPM, QOI, JP2 |
 | Videos | MP4, MKV, MOV, AVI, WebM, WMV, FLV, M4V, MPG, MPEG, TS, M2TS, MTS, 3GP, OGV, VOB, MXF, ASF |
 
 HEIC and some other photo formats depend on the image codecs installed in Windows.
@@ -67,15 +68,19 @@ HEIC and some other photo formats depend on the image codecs installed in Window
 | One frame back / forward | `,` / `.` |
 | Set trim start / end (edit mode) | `[` / `]` |
 | Undo all edits | `Ctrl+Z` |
+| Remove selected part of a video (edit mode) | `X` |
 | Save / open | `Ctrl+S` / `Ctrl+O` |
 | File info | `I` |
 
-## Limitations
+## Updates and settings
 
-- Photos save as JPEG (from JPEG) or PNG. Camera metadata isn't kept.
-- Videos export as MP4 (H.264 + AAC). Only the first audio track is kept, subtitles are dropped and HDR isn't preserved.
-- Trimming cuts the start and end, not sections from the middle.
-- The viewer's interface is in English. The installer and uninstaller are translated.
+Lumen checks for new versions when it opens. Open **Settings** (top right) to update, go back to another version, change language or decoding, or uninstall.
+
+## Good to know
+
+- Camera data is kept when saving JPEG to JPEG. HEIC, ICO, PSD, DDS and HDR photos save as PNG; animated GIFs use the first frame.
+- Edited videos are re-encoded. AVI, WMV and other older containers save as MKV.
+- Playback uses the first audio track. Picture-based subtitles can't be saved into MP4, and Dolby Vision isn't preserved.
 
 ## Credits
 
