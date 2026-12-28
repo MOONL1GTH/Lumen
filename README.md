@@ -19,7 +19,7 @@ Open a photo or a video and that's all you see: your file, two arrows, and a few
 - **Photos and videos in one app.** Move through everything in a folder with the arrow keys.
 - **Real full screen.** The picture covers the whole display. Press `Z` to see it uncropped.
 - **Distraction-free video.** Controls hide on their own, with 10-second skip buttons when you need them.
-- **Simple editing.** Rotate, crop, adjust brightness, contrast, saturation and warmth, and trim videos.
+- **Simple editing.** Rotate, crop, adjust brightness, contrast, saturation and warmth, and cut videos into blocks.
 - **Updates itself** and speaks English, Spanish, Portuguese, Russian and Chinese.
 - **Your originals are safe.** **Save** creates a new file in `Pictures\Lumen` or `Videos\Lumen`.
 
@@ -68,7 +68,8 @@ HEIC and some other photo formats depend on the image codecs installed in Window
 | One frame back / forward | `,` / `.` |
 | Set trim start / end (edit mode) | `[` / `]` |
 | Undo all edits | `Ctrl+Z` |
-| Remove selected part of a video (edit mode) | `X` |
+| Split video at the playhead (edit mode) | `S` |
+| Remove or restore a block (edit mode) | `X` or `Delete` |
 | Save / open | `Ctrl+S` / `Ctrl+O` |
 | File info | `I` |
 
